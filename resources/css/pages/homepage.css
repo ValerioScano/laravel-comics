@@ -1,0 +1,6 @@
+.hero-section {
+    background-image: url("../../img/jumbotron.jpg");
+    background-size: cover;
+    background-position: start;
+    min-height: 300px;
+}
